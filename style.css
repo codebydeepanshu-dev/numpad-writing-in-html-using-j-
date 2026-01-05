@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color:white;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+
+
+}
+ body {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+ }
+div {
+  
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  
+ }
+ h2{
+font-family: monospace;
+font-size: 200px;
+ }
